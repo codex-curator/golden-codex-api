@@ -24,7 +24,7 @@ import requests
 # ============ Configuration ============
 
 API_URL = "https://api-gateway-172867820131.us-west1.run.app/v1"
-API_KEY = os.environ.get("GCX_API_KEY", "gcx_live_VUYASdHPY9UNqmqQyAqEevBvyGNz6OHj")
+API_KEY = os.environ.get("GCX_API_KEY")
 GCS_BUCKET = "codex-public-assets"
 GCS_PREFIX = "genesis-intake"
 INTAKE_DIR = Path("/mnt/d/GALLERY/INTAKE - PROCESS")
